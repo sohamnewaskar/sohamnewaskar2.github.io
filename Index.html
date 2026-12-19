@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMARTX - Smart Watch</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial;background:#080d18;color:white}
+header{padding:22px 8%;background:#101827;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:27px;font-weight:bold;color:#38d9ff}
+nav a{color:white;text-decoration:none;margin-left:18px}
+.hero{min-height:80vh;display:flex;justify-content:space-around;align-items:center;padding:40px 8%;gap:30px;flex-wrap:wrap}
+.hero-content{max-width:450px}
+.hero h1{font-size:45px;margin-bottom:20px}
+.hero span,h2{color:#38d9ff}
+.hero p{color:#cbd5e1;line-height:1.8}
+.watch{width:300px;max-width:100%;border-radius:20px}
+.btn{display:inline-block;margin-top:22px;padding:13px 28px;background:#38d9ff;color:#08111e;text-decoration:none;border-radius:25px;font-weight:bold;border:0;cursor:pointer}
+section{padding:65px 8%;text-align:center}
+h2{font-size:30px;margin-bottom:28px}
+.features{display:flex;justify-content:center;flex-wrap:wrap;gap:18px}
+.card{background:#152237;padding:25px;border-radius:14px;width:220px;border:1px solid #263d57}
+.card h3{color:#38d9ff;margin-bottom:12px}
+.card p{color:#cbd5e1;line-height:1.6}
+.price{font-size:36px;color:#38d9ff;margin:20px}
+.specs{max-width:550px;margin:auto}
+.specs p{padding:14px;background:#152237;margin:8px;border-radius:8px}
+footer{padding:25px;text-align:center;background:#101827;color:#94a3b8}
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+nav a{margin:5px;font-size:13px}
+.hero{text-align:center}
+.hero h1{font-size:34px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SMARTX</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#features">Features</a>
+<a href="#specs">Specifications</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>Meet Your New <span>Smart Watch</span></h1>
+<p>Experience smart technology on your wrist.
+Track your fitness and stay connected with SMARTX.</p>
+<a href="#features" class="btn">Explore Product</a>
+</div>
+<img class="watch"
+src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"
+alt="Smart Watch">
+</div>
+
+<section id="features">
+<h2>Product Features</h2>
+<div class="features">
+<div class="card"><h3>Heart Rate</h3><p>Heart rate tracking features.</p></div>
+<div class="card"><h3>Fitness Tracking</h3><p>Track your daily activities.</p></div>
+<div class="card"><h3>Bluetooth</h3><p>Connect with your smartphone.</p></div>
+<div class="card"><h3>Smart Display</h3><p>View notifications easily.</p></div>
+</div>
+</section>
+
+<section id="specs">
+<h2>Specifications</h2>
+<div class="specs">
+<p>Display: Touchscreen</p>
+<p>Connectivity: Bluetooth</p>
+<p>Design: Modern and Lightweight</p>
+<p>Compatibility: Supported Smartphones</p>
+<p>Tracking: Fitness and Activity</p>
+</div>
+</section>
+
+<section id="buy">
+<h2>Get Your SMARTX Today</h2>
+<p>Demo Price</p>
+<div class="price">₹2,499</div>
+<button class="btn" onclick="alert('This is a demo website. No actual purchase available.')">Buy Now</button>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>SMARTX Product Store</p>
+<p>Email: support@example.com</p>
+</section>
+
+<footer>© 2026 SMARTX | By Soham Newaskar</footer>
+
+</body>
+</html>
